@@ -2,13 +2,13 @@
   "name": "meghana-portfolio",
   "private": true,
   "version": "0.0.0",
-  "homepage": "https://meghanareddypasham-339.github.io/meghanaportfolioreact/",
+  "homepage": "https://meghanareddypasham-339.github.io/meghanaportfolio-react",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "eslint .",
     "preview": "vite preview",
+    "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
